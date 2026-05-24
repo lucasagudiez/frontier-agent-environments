@@ -1,0 +1,172 @@
+version: 1
+updated_at_utc: '2026-05-24T08:26:04Z'
+repo: frontier-agent-environments
+features:
+- feature: dynamic task state
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: browser/app/GUI action traces
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: environment reset and replay
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: verifiers and automatic graders
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: user-goal/task rubrics
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: failure taxonomy
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: trace-to-scorecard conversion
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: stale-state and changing-UI scenarios
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: unsafe or unnecessary tool action detection
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: 'research item: OpenAI Computer-Using Agent / Operator-style work'
+  source: OpenAI Computer-Using Agent / Operator-style work
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Meta Agents Research Environments'
+  source: Meta Agents Research Environments
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Anthropic Demystifying Evals for AI Agents'
+  source: Anthropic Demystifying Evals for AI Agents
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: OSWorld / OSWorld-Verified'
+  source: OSWorld / OSWorld-Verified
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: WebArena'
+  source: WebArena
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Mind2Web'
+  source: Mind2Web
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: GroundCUA / computer-use grounding'
+  source: GroundCUA / computer-use grounding
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Computer Agent Arena'
+  source: Computer Agent Arena
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: OpenAI-style grader/verifier example
+  source: OpenAI Residency / Frontier Evals packet
+  status: planned
+  notes: Add one example verifier that converts trace data into feedback/training signal.
+- feature: real computer environment tasks
+  source: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: multimodal observation/action traces
+  source: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: execution-based evaluation
+  source: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: web environment tasks
+  source: 'WebArena: A Realistic Web Environment for Building Autonomous Agents'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: functional correctness
+  source: 'WebArena: A Realistic Web Environment for Building Autonomous Agents'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: multi-step web navigation
+  source: 'WebArena: A Realistic Web Environment for Building Autonomous Agents'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: web task decomposition
+  source: 'Mind2Web: Towards a Generalist Agent for the Web'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: HTML/action grounding
+  source: 'Mind2Web: Towards a Generalist Agent for the Web'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: cross-domain generalization
+  source: 'Mind2Web: Towards a Generalist Agent for the Web'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: dynamic environments
+  source: 'ARE: Scaling Up Agent Environments and Evaluations'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: verifiers
+  source: 'ARE: Scaling Up Agent Environments and Evaluations'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: agent orchestration
+  source: 'ARE: Scaling Up Agent Environments and Evaluations'
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: agent eval design
+  source: Demystifying evals for AI agents
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: rubrics
+  source: Demystifying evals for AI agents
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: tool-use evaluation
+  source: Demystifying evals for AI agents
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: GUI operation
+  source: Computer-Using Agent
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: computer-use agent traces
+  source: Computer-Using Agent
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: safety and task constraints
+  source: Computer-Using Agent
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: 'research item: OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  source: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: WebArena: A Realistic Web Environment for Building Autonomous Agents'
+  source: 'WebArena: A Realistic Web Environment for Building Autonomous Agents'
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Mind2Web: Towards a Generalist Agent for the Web'
+  source: 'Mind2Web: Towards a Generalist Agent for the Web'
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: ARE: Scaling Up Agent Environments and Evaluations'
+  source: 'ARE: Scaling Up Agent Environments and Evaluations'
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Demystifying evals for AI agents'
+  source: Demystifying evals for AI agents
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Computer-Using Agent'
+  source: Computer-Using Agent
+  status: planned
+  notes: Research and decide whether to implement/scaffold.

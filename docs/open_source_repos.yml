@@ -1,0 +1,95 @@
+version: 1
+repo: frontier-agent-environments
+repos:
+- name: OSWorld
+  status: researched_exact_source
+  url: https://github.com/xlang-ai/OSWorld
+  owner_org_or_author: xlang-ai
+  license: Apache-2.0
+  stars_if_available: 2.9k
+  what_features_it_has:
+  - real desktop/computer tasks
+  - multimodal agent evaluation
+  - benchmark tooling and example eval configs
+  what_features_it_lacks:
+  - lightweight local-only runner path in this repo
+  what_we_can_reproduce_or_extend:
+  - task schema mapping into our scenario specs
+  - trace-to-scorecard compatibility layer
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+- name: WebArena
+  status: researched_exact_source
+  url: https://github.com/web-arena-x/webarena
+  owner_org_or_author: web-arena-x
+  license: Apache-2.0
+  stars_if_available: 1.5k
+  what_features_it_has:
+  - realistic multi-site web environment
+  - evaluation harness and configs
+  - task execution in browser environment
+  what_features_it_lacks:
+  - direct desktop app / non-browser environment coverage
+  what_we_can_reproduce_or_extend:
+  - web task scenario adapters
+  - verifier abstractions shared with desktop scenarios
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+- name: Mind2Web
+  status: researched_exact_source
+  url: https://github.com/OSU-NLP-Group/Mind2Web
+  owner_org_or_author: OSU-NLP-Group
+  license: CC-BY-4.0 (dataset), code license in repository
+  stars_if_available: 991
+  what_features_it_has:
+  - large-scale web agent dataset
+  - HTML grounding for action prediction
+  - benchmark for cross-domain web generalization
+  what_features_it_lacks:
+  - full interactive environment comparable to WebArena/OSWorld
+  what_we_can_reproduce_or_extend:
+  - task decomposition traces for scenario authoring
+  - grounding signal features for evaluator inputs
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+- name: browser-use agents
+  status: researched_exact_source
+  url: https://github.com/browser-use/browser-use
+  owner_org_or_author: browser-use
+  license: MIT
+  stars_if_available: 95.1k
+  what_features_it_has:
+  - browser automation agent framework
+  - GUI action/state loop via Playwright-backed execution
+  - CLI plus Python SDK patterns for agent workflows
+  what_features_it_lacks:
+  - benchmark-first verifier suite comparable to ARE-style task verifiers
+  - desktop-native non-browser environment coverage
+  what_we_can_reproduce_or_extend:
+  - browser task scenario adapters and trace capture shape
+  - action-policy checks for unsafe web interactions
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+- name: computer-use agent benchmark repos
+  status: seed_to_research
+  url: null
+  license: null
+  features: []
+  gaps: []
+  outreach_targets: []
+- name: Meta Agents Research Environments
+  status: researched_exact_source
+  url: https://facebookresearch.github.io/meta-agents-research-environments/
+  owner_org_or_author: Meta AI
+  license: null
+  stars_if_available: null
+  what_features_it_has:
+  - dynamic environments
+  - verifiers
+  - tools
+  what_features_it_lacks:
+  - external contribution mapping TBD
+  what_we_can_reproduce_or_extend: []
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+updated_at_utc: '2026-05-24T08:26:04Z'

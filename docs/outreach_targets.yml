@@ -1,0 +1,284 @@
+version: 1
+repo: frontier-agent-environments
+targets:
+- name: Anthropic AI Observability team
+  organization: Anthropic
+  tier: tier_1_team
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: agent/model observability
+  source_url: https://www.anthropic.com/careers/jobs
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://www.anthropic.com/careers/jobs
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Anthropic Environment Scaling team
+  organization: Anthropic
+  tier: tier_1_team
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: environment scaling for agents
+  source_url: https://www.anthropic.com/careers/jobs
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://www.anthropic.com/careers/jobs
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Anthropic Model Evaluations team
+  organization: Anthropic
+  tier: tier_1_team
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: model evaluations / live checkpoint evals / infrastructure
+  source_url: https://www.anthropic.com/careers/jobs
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://www.anthropic.com/careers/jobs
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Anthropic Universes team
+  organization: Anthropic
+  tier: tier_1_team
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: agent universes / environments
+  source_url: https://www.anthropic.com/careers/jobs
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://www.anthropic.com/careers/jobs
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Meta ARE authors - Grégoire Mialon
+  organization: Meta AI
+  tier: tier_1_author
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: ARE / agent environments
+  source_url: https://arxiv.org/abs/2509.17158
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://ai.meta.com/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Meta ARE authors - Mengjue Wang
+  organization: Meta AI
+  tier: tier_1_author
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: ARE / agent environments
+  source_url: https://arxiv.org/abs/2509.17158
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://ai.meta.com/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Meta ARE authors - Pierre Andrews
+  organization: Meta AI
+  tier: tier_1_author
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: ARE dynamic agent environments
+  source_url: https://arxiv.org/abs/2509.17158
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://ai.meta.com/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Meta ARE authors - Thomas Scialom
+  organization: Meta AI
+  tier: tier_1_author
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: ARE / agent environments
+  source_url: https://arxiv.org/abs/2509.17158
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://ai.meta.com/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: OpenAI Agentic Post-Training team
+  organization: OpenAI
+  tier: tier_1_team
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: agentic model reliability / evals / product signal
+  source_url: https://openai.com/careers/researcher-agentic-post-training-san-francisco/
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://openai.com/careers/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: OpenAI Computer-Using Agent post-training team
+  organization: OpenAI
+  tier: tier_1_team
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: computer-use agents / evals / graders / environments
+  source_url: https://openai.com/careers/researcher-computer-use-agent-post-training-san-francisco/
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://openai.com/careers/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: OpenAI Frontier Evals & Environments team
+  organization: OpenAI
+  tier: tier_1_team
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: north-star eval environments / model-failure discovery
+  source_url: https://openai.com/careers/
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://openai.com/careers/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: OSWorld / XLANG Lab maintainers
+  organization: XLANG Lab
+  tier: tier_2_maintainer
+  quality_score_0_5: 4
+  status: needs_public_contact_resolution
+  why_high_quality: computer-use benchmark contribution path
+  source_url: https://github.com/xlang-ai/OSWorld
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_type: github_repo
+  contact_email: null
+  contact_url: https://github.com/xlang-ai/OSWorld/issues
+  contact_confidence: high
+  contact_notes: Use GitHub issue after memo quality review.
+  contact_resolved_at_utc: '2026-05-24T04:57:16Z'
+  contact_resolution_status: resolved
+- name: Anthropic Environment Scaling / Universes researchers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://www.anthropic.com/careers/jobs
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Anthropic Model Evaluations researchers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://www.anthropic.com/careers/jobs
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Meta ARE authors
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_resolution_status: resolved
+  contact_type: research_page
+  contact_email: null
+  contact_url: https://ai.meta.com/research/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Mind2Web maintainers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_type: github_repo
+  contact_email: null
+  contact_url: https://github.com/OSU-NLP-Group/Mind2Web/issues
+  contact_confidence: high
+  contact_notes: Use GitHub issue after memo quality review.
+  contact_resolved_at_utc: '2026-05-24T04:57:16Z'
+  contact_resolution_status: resolved
+- name: OpenAI Computer-Using Agent researchers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://openai.com/careers/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: OpenAI Frontier Evals & Environments researchers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://openai.com/careers/
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: OSWorld maintainers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_type: github_repo
+  contact_email: null
+  contact_url: https://github.com/xlang-ai/OSWorld/issues
+  contact_confidence: high
+  contact_notes: Use GitHub issue after memo quality review.
+  contact_resolved_at_utc: '2026-05-24T04:57:16Z'
+  contact_resolution_status: resolved
+- name: WebArena maintainers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_type: github_repo
+  contact_email: null
+  contact_url: https://github.com/web-arena-x/webarena/issues
+  contact_confidence: high
+  contact_notes: Use GitHub issue after memo quality review.
+  contact_resolved_at_utc: '2026-05-24T04:57:16Z'
+  contact_resolution_status: resolved
+updated_at_utc: '2026-05-24T08:46:04Z'

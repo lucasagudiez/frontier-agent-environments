@@ -1,0 +1,20 @@
+version: 1
+repo: frontier-agent-environments
+target_labs:
+- OpenAI Frontier Evals & Environments
+- OpenAI Agentic Post-Training
+- Anthropic Model Evaluations
+- Anthropic Environment Scaling
+- Anthropic Universes
+- Meta Agents Research Environments
+- OSWorld/WebArena/Mind2Web maintainers
+research_questions:
+- dynamic task state
+- browser/app/GUI action traces
+- environment reset and replay
+- verifiers and automatic graders
+- user-goal/task rubrics
+- failure taxonomy
+- trace-to-scorecard conversion
+- stale-state and changing-UI scenarios
+- unsafe or unnecessary tool action detection

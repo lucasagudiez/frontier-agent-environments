@@ -1,0 +1,11 @@
+version: 1
+repo: frontier-agent-environments
+status: phase_1_research_in_progress
+created_at_utc: '2026-05-22T20:25:20Z'
+public_claim: prototype/scaffold only
+next_actions:
+- complete remaining latest papers research entries
+- research remaining open-source repos
+- research blogs/project pages
+- update feature matrix
+- draft outreach to top researchers

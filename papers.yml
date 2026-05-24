@@ -1,0 +1,148 @@
+version: 1
+updated_at_utc: '2026-05-24T08:26:04Z'
+repo: frontier-agent-environments
+papers:
+- title: OpenAI Computer-Using Agent / Operator-style work
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: Meta Agents Research Environments
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: Anthropic Demystifying Evals for AI Agents
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: OSWorld / OSWorld-Verified
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: WebArena
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: Mind2Web
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: GroundCUA / computer-use grounding
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: Computer Agent Arena
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  status: researched_exact_source
+  url: https://arxiv.org/abs/2404.07972
+  authors: null
+  lab_or_institution: OSWorld authors
+  key_contribution: Real desktop/computer environment benchmark for multimodal agents.
+  features_to_include_or_track:
+  - real computer environment tasks
+  - multimodal observation/action traces
+  - execution-based evaluation
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: 'WebArena: A Realistic Web Environment for Building Autonomous Agents'
+  status: researched_exact_source
+  url: https://arxiv.org/abs/2307.13854
+  authors: null
+  lab_or_institution: Carnegie Mellon University / Salesforce Research
+  key_contribution: Realistic web task environment for autonomous agents.
+  features_to_include_or_track:
+  - web environment tasks
+  - functional correctness
+  - multi-step web navigation
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: 'Mind2Web: Towards a Generalist Agent for the Web'
+  status: researched_exact_source
+  url: https://arxiv.org/abs/2306.06070
+  authors: null
+  lab_or_institution: Mind2Web authors
+  key_contribution: Large-scale dataset for web agent generalization.
+  features_to_include_or_track:
+  - web task decomposition
+  - HTML/action grounding
+  - cross-domain generalization
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: 'ARE: Scaling Up Agent Environments and Evaluations'
+  status: researched_exact_source
+  url: https://facebookresearch.github.io/meta-agents-research-environments/
+  authors: null
+  lab_or_institution: Meta AI
+  key_contribution: Agent Research Environments platform with dynamic environments, tools, rules, and verifiers.
+  features_to_include_or_track:
+  - dynamic environments
+  - verifiers
+  - agent orchestration
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: Demystifying evals for AI agents
+  status: researched_exact_source
+  url: https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
+  authors: null
+  lab_or_institution: Anthropic
+  key_contribution: Engineering guidance for structuring agent evaluations.
+  features_to_include_or_track:
+  - agent eval design
+  - rubrics
+  - tool-use evaluation
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: Computer-Using Agent
+  status: researched_exact_source
+  url: https://openai.com/index/computer-using-agent/
+  authors: null
+  lab_or_institution: OpenAI
+  key_contribution: OpenAI computer-use agent / Operator-style public system description.
+  features_to_include_or_track:
+  - GUI operation
+  - computer-use agent traces
+  - safety and task constraints
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []

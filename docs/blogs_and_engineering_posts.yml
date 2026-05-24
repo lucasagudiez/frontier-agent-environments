@@ -1,0 +1,60 @@
+version: 1
+repo: frontier-agent-environments
+posts:
+- title: 'seed: lab/project blogs to research'
+  source: null
+  url: null
+  date: null
+  features_or_design_patterns_to_adapt: []
+- title: OpenAI computer-use agent posts
+  status: seed_to_research
+  source: null
+  url: null
+  date: null
+  key_claims: []
+  features_or_design_patterns_to_adapt: []
+  target_lab_signal: null
+- title: Anthropic agent evals engineering posts
+  status: seed_to_research
+  source: null
+  url: null
+  date: null
+  key_claims: []
+  features_or_design_patterns_to_adapt: []
+  target_lab_signal: null
+- title: Meta ARE project page
+  status: researched_exact_source
+  source: Meta AI
+  url: https://facebookresearch.github.io/meta-agents-research-environments/
+  date: null
+  key_claims:
+  - dynamic environments with configurable rules and tools
+  - verifier-first evaluation for agent performance
+  features_or_design_patterns_to_adapt:
+  - reusable verifier interfaces
+  - environment/task configuration schemas
+  target_lab_signal: Meta AI
+- title: Computer-Using Agent
+  status: researched_exact_source
+  source: OpenAI
+  url: https://openai.com/index/computer-using-agent/
+  date: null
+  key_claims:
+  - computer-use agents operate GUIs
+  - safety constraints matter
+  features_or_design_patterns_to_adapt:
+  - GUI action traces
+  - safe action policy checks
+  target_lab_signal: OpenAI
+- title: Demystifying evals for AI agents
+  status: researched_exact_source
+  source: Anthropic
+  url: https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
+  date: null
+  key_claims:
+  - agent evals require structure and rubrics
+  features_or_design_patterns_to_adapt:
+  - rubrics
+  - tool-use evals
+  target_lab_signal: Anthropic
+updated_at_utc: '2026-05-24T08:26:04Z'

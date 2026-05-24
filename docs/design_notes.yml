@@ -1,0 +1,5 @@
+version: 1
+repo: frontier-agent-environments
+notes:
+- 'Keep claims honest: prototype/scaffold until implemented and tested.'
+- Map every feature to paper/repo/blog evidence.
